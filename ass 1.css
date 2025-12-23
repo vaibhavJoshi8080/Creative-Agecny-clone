@@ -1,0 +1,1786 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+.page1{
+    background-image: url(img/carousel-1.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 140%;
+    height: 290px;
+    /* opacity: 0.7; */
+}
+.parent-box{
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    border-radius: 3px;
+    padding-top: 4px;
+    display: inline-block;
+    margin-top: 20px;
+    margin-left: 20px;   
+}
+.line{
+    width:30px;
+    height: 5px;
+    background-color: black;
+    border-radius: 2px;
+    margin-left: 4px;
+    margin: 4px;  
+}
+.slider{
+    width: 40px;
+    height: 40px;
+    padding-top: 4px;
+    margin-top: 45px;
+}
+.circle{
+    width:15px;
+    height:15px;
+    background-color: white;
+    border-radius: 50%;
+    margin-left: 4px;
+    margin: 10px;  
+}
+.logo{
+    margin-left: 34%;
+    margin-top: -32%;
+    color: white;
+    font-weight: 850;
+}
+.span-h1{
+    color: goldenrod;
+}
+.page1-ul{
+    display: none;
+    list-style: none;
+    text-align: right;
+    margin-top: -4%;
+}
+.page1-ul li{
+    display: inline-block;
+    color: white;
+}
+.page1-ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0px 17px;
+}
+.page1-p{
+    color: white;
+    margin-left: 85px;
+    margin-top: 40px;
+}
+.page1-h1{
+    color: white;
+    margin-left: 85px;
+    margin-top: 12px;
+    margin-bottom: 28px;
+    font-size: 25px;
+}
+.page1-a{
+    text-decoration: none;
+    color: black;
+   margin-left: 32%;
+   font-size: 20px;
+   font-weight: 600;
+   padding: 8px;
+   background-color: goldenrod;
+   border-radius: 4px;
+}
+.yellow{
+    background-color: goldenrod;
+}
+
+.page2{
+    background-color: white;
+    width: 100%;
+    height: 200%;
+    padding-bottom: 3%;
+    /* border: 1px solid red; */
+}
+.page2-img{
+    width: 80%;
+    height: 45%;
+    margin-top: 8%;
+    margin-left: 10%;
+    margin-bottom: 20px;
+    border: 1px solid grey;
+    padding: 12px; 
+}
+.page2-a{
+    background-color: goldenrod;
+    color: white;
+    text-decoration:  none;
+    font-size: 13px;
+    padding: 2px;
+    border-radius: 4px;
+    font-weight: 500;
+    margin-left: 37px;    
+}
+.page2-h1{
+    margin-top: 10px;
+    margin-left: 37px;
+    font-weight: 800;
+    font-size: 20px;
+    
+}
+.page2-p{
+    margin-top: 15px;
+    margin-left: 37px;
+    margin-bottom: 20px;
+    padding-right: 32px;
+}
+.page2-a1{
+    text-decoration: none;
+    color: black;
+   margin-left: 37px;
+   font-size: 22px;
+   font-weight: 500;
+   padding: 8px;
+   background-color: goldenrod;
+   border-radius: 4px;
+}
+.page2-div{
+    border: 1px solid grey;
+    padding: 2% 2% 1% 1%;
+    display: block;
+    margin-top: 20px;
+    margin-left: 8.2%;
+    margin-right: 6.1%;
+}
+.icon{
+    display: inline-block;
+    color: goldenrod;
+    margin-left: 13%;
+    position: absolute;
+    margin-top: 2%;
+    font-size: 25px;
+}
+.page2-div-h4{
+    margin-left: 25%;
+    margin-bottom: 1.8%;
+}
+.page2-add{
+    margin-left: 25%;
+}
+.page3{
+    background-color: white;
+    /* border: 1px solid red; */
+    width: 100%;
+    height: 840px;
+    padding-top: 3%;
+}
+.page3-a{
+    background-color: goldenrod;
+    color: white;
+    text-decoration:  none;
+    font-size: 13px;
+    padding: 2px;
+    border-radius: 4px;
+    font-weight: 500;
+    margin-left: 37px;    
+}
+.page3-h1{
+    margin-top: 10px;
+    margin-left: 37px;
+    font-weight: 800;
+    font-size: 20px;
+    
+}
+.page3-p{
+    margin-top: 15px;
+    margin-left: 37px;
+    margin-bottom: 20px;
+    padding-right: 32px;
+}
+.page3-a1{
+    text-decoration: none;
+    color: black;
+    margin-top: 10%;
+   margin-left: 37px;
+   font-size: 22px;
+   font-weight: 500;
+   padding: 8px;
+   background-color: goldenrod;
+   border-radius: 4px;
+}
+.page3-div{
+    margin-top: 20px;
+}
+.icon1{
+    color: goldenrod;
+    margin-left: 10%;
+    position: absolute;
+    margin-top: 2%;
+    font-size: 35px;
+}
+.page3-h4{
+    position: absolute;
+    margin-left: 22%;
+    margin-top: 2%;
+}
+.page3-p1{
+    position: absolute;
+    margin-left: 22%;
+    margin-top: 10%;
+}
+.page3-a2{
+    color: goldenrod;
+    position: absolute;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 27%;
+    margin-left: 22%;
+}
+
+.page4{
+    background-color: white;
+    /* border: 1px solid red; */
+    width: 100%;
+    height: 510px;
+    padding-top: 3%;
+}
+.page4-a{
+    background-color: goldenrod;
+    color: white;
+    text-decoration:  none;
+    font-size: 13px;
+    padding: 2px;
+    border-radius: 4px;
+    font-weight: 500;
+    margin-left: 37px; 
+    /* margin-right: 50%;    */
+}
+.page4-h1{
+    /* display: inline-block; */
+    margin-top: 15px;
+    margin-left: 37px;
+    font-weight: 800;
+    font-size: 25px;    
+}
+.page4-p{
+    margin-top: 15px;
+    margin-left: 37px;
+    margin-bottom: 20px;
+    padding-right: 32px;
+}
+.page4-p1{
+    margin-top: 15px;
+    margin-left: 37px;
+    margin-bottom: 20px;
+    padding-right: 32px;
+    line-height: 0.5;
+    font-weight: 600;
+}
+.span-p{
+    color: goldenrod;
+    font-size: 22px;
+
+}
+.page4-a1{
+    text-decoration: none;
+    color: black;
+    margin-top: 10%;
+   margin-left: 37px;
+   font-size: 20px;
+   font-weight: 500;
+   padding: 6px;
+   background-color: goldenrod;
+   border-radius: 4px;
+}
+.num-box{
+    margin-top: 3.5%;
+    margin-left: 8.2%;
+    display: inline-block;
+    border: 1px solid #ccc;
+    padding: 3%;
+}
+.num-box-h1{
+    text-align: center;
+    color: goldenrod
+}
+.num-box-p{
+    font-weight: 600;
+    text-align: center;
+}
+
+.b225{
+    padding-right: 10%;
+    text-align: center;
+}
+.b1050{
+    padding-right: 10%;
+}
+
+.page5{
+    background-color: white;
+    /* border: 1px solid red; */
+    width: 100%;
+    height: 1250px;
+    padding-top: 3%;
+}
+.page5-a{
+    background-color: goldenrod;
+    color: white;
+    text-decoration:  none;
+    font-size: 13px;
+    padding: 2px;
+    border-radius: 4px;
+    font-weight: 500;
+    margin-left: 37px;    
+}
+.page5-h1{
+    margin-top: 10px;
+    margin-left: 37px;
+    font-weight: 800;
+    font-size: 20px;
+    
+}
+.page5-p{
+    margin-top: 15px;
+    margin-left: 37px;
+    margin-bottom: 20px;
+    padding-right: 32px;
+}
+.page5-a1{
+    text-decoration: none;
+    color: black;
+    margin-top: 10%;
+   margin-left: 37px;
+   font-size: 20px;
+   font-weight: 500;
+   padding: 6px;
+   background-color: goldenrod;
+   border-radius: 4px;
+    
+}
+.div-img{
+    width: 250px;
+    height: 320px;
+    margin-top: 5%;
+    margin-left: 20%;
+    border: 1px solid grey;
+    padding-bottom: 25%;
+}
+.div-h3{
+    text-align: center;
+    margin-top: -16%;
+}
+.div-p{
+    text-align: center;
+    margin-top: 2%;
+}
+.slider-column{
+    display: none;
+}
+.swiper{
+    width:10px;
+    height:10px;
+    background-color: grey;
+    border-radius: 50%;
+    margin-left: 4px;
+    margin: 6px;  
+}
+.yellow1{
+    background-color: goldenrod;
+}
+
+.page6{
+    background-color: white;
+    /* border: 1px solid red; */
+    width: 100%;
+    height: 1080px;
+    padding-top: 3%;
+}
+.page6-a{
+    background-color: goldenrod;
+    color: white;
+    text-decoration:  none;
+    font-size: 13px;
+    padding: 2px;
+    border-radius: 4px;
+    font-weight: 500;
+    margin-left: 37px;    
+}
+.page6-h1{
+    margin-top: 10px;
+    margin-left: 37px;
+    font-weight: 800;
+    font-size: 20px;
+    
+}
+.page6-p{
+    margin-top: 15px;
+    margin-left: 37px;
+    margin-bottom: 20px;
+    padding-right: 32px;
+}
+.page6-h4{
+    margin-top: 8px;
+    margin-left: 37px;
+    font-size: 20px;
+    margin-bottom: 12px;
+
+}
+.page6-a1{
+    text-decoration: none;
+    color: black;
+    margin-top: 10%;
+   margin-left: 37px;
+   font-size: 22px;
+   font-weight: 500;
+   padding: 8px;
+   background-color: goldenrod;
+   border-radius: 4px;
+}
+.price-box{
+    margin: 5%;
+    width: 250px;
+    height: 350px;
+    margin-left: 19%;
+    margin-top: 5%;
+    border: 1px solid rgb(197, 195, 195);    
+}
+.price-div{
+    background-color: goldenrod;
+    text-align: center;
+    padding: 10%;
+}
+.price-div-h3{
+    font-size: 20px;
+}
+
+.price-div-h2{
+    font-size: 30px;
+}
+.sup{
+    font-weight: 40px;
+    font-size: 20px;
+}
+.sub {
+    font-size: 15px;
+}
+.price-box-p{
+    text-align: center;
+    margin-left: 7%;
+    margin-top: 8%;
+}
+.price-box-a{
+    position: absolute;
+    text-decoration: none;
+    color: black;
+    margin-top: 6%;
+   margin-left: 14.5%;
+   font-size: 22px;
+   font-weight: 500;
+   padding: 6px;
+   background-color: goldenrod;
+   border-radius: 4px;
+}
+.page7{
+    background-color: white;
+    /* border: 1px solid red; */
+    width: 100%;
+    height: 690px;
+    padding-top: 3%;
+}
+.page7-a{
+    background-color: goldenrod;
+    color: white;
+    text-decoration:  none;
+    font-size: 13px;
+    padding: 2px;
+    border-radius: 4px;
+    font-weight: 500;
+    margin-left: 37px;    
+}
+.page7-h1{
+    margin-top: 10px;
+    margin-left: 37px;
+    font-weight: 800;
+    font-size: 20px;
+    
+}
+.page7-p{
+    margin-top: 15px;
+    margin-left: 37px;
+    margin-bottom: 20px;
+    padding-right: 32px;
+}
+.page7-a1{
+    text-decoration: none;
+    color: black;
+    margin-top: 10%;
+   margin-left: 37px;
+   font-size: 22px;
+   font-weight: 500;
+   padding: 8px;
+   background-color: goldenrod;
+   border-radius: 4px;
+}
+.div1-p1{
+    margin-left: 15%;
+    margin-top: 8%;
+    margin-right: 23%;
+    border: 1px solid rgb(184, 180, 180);
+    padding: 20px 10px 20px 10px;
+}
+.page7-img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-left: 15%;
+    margin-top: 4%;
+}
+.page7-h3{
+    margin-left: 33.5%;
+    margin-top: -14%;
+}
+.page7-p2{
+    margin-left: 33.5%;
+    margin-top: 1.5%;
+}
+.slider-column1{
+    display: none;
+}
+.swiper1{
+    width:10px;
+    height:10px;
+    background-color: grey;
+    border-radius: 50%;
+    margin-left: 4px;
+    margin: 6px;  
+}
+.yellow2{
+    background-color: goldenrod;
+}
+
+.page8{
+    background-color: white;
+    /* border: 1px solid red; */
+    width: 100%;
+    height: 860px;
+    padding-top: 1%;
+}
+.page8-a{
+    background-color: goldenrod;
+    color: white;
+    text-decoration:  none;
+    font-size: 13.5px;
+    padding: 2px;
+    border-radius: 4px;
+    font-weight: 400;
+    margin-left: 40%;    
+}
+.page8-h3{
+    text-align: center;
+    margin-top: 10px;
+    font-weight: 800;    
+}
+.page8-div1-img{
+    width: 330px;
+    height: 370px;
+    margin-left: 10.5%;
+    margin-top: 3%;
+    border: 1px solid rgb(192, 191, 191);
+    padding-bottom: 30%;
+}
+.page8-yellow{
+    position: absolute;
+    width: 15%;
+    background-color: goldenrod;
+    text-align: center;
+    margin-left: 10.5%;
+    margin-top: -45.7%;
+    padding: 1%;
+}
+.page8-div1-img1{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    left: 15%;
+    margin-top: 63%;
+}
+.page8-div1-p{
+    position: absolute;
+    margin-top: -25.5%;
+    margin-left: 28%;
+}
+.page8-icon{
+    color: goldenrod;
+    position: absolute;
+    font-size: 17px;
+    left: 50%;
+    margin-top: 65.5%;
+   
+}
+.page8-div1-p1{
+    position: absolute;
+    margin-top: -25.5%;
+    margin-left: 56%;
+}
+.page8-div1-h5{
+    position: absolute;
+    margin-top: -13.5%;
+    margin-right: 11%;
+    margin-left: 16.5%;
+    font-weight: 600px;
+}
+.footer{
+    width: 100%;
+    height: 900px;
+    border: 1px solid red;
+    background-color: black;
+}
+.footer-h1{
+    color: white;
+    text-align: center;
+    font-size: 35px;
+}
+.footer-span1{
+    color: goldenrod;
+}
+.footer-p{
+    color: white;
+    margin-top: 1%;
+    margin-left: 17%;
+    margin-right: 5%;
+}
+.page9-icon{
+    margin-left: 40%;
+    margin-top: 2%;
+}
+.Quick-links{
+    text-align: center;
+    color: goldenrod;
+    margin-top: 5%;
+    padding-bottom: 2%;
+}
+.Quick-home{
+    margin-left: 41%;
+    color: white;
+    font-size: 17px;
+}
+.span-p{
+    color: goldenrod;
+}
+.Popular-links{
+    text-align: center;
+    color: goldenrod;
+    margin-top: 5%;
+    padding-bottom: 2%;
+}
+.Popular-home{
+    margin-left: 41%;
+    color: white;
+    font-size: 17px;
+}
+.get-in-touch{
+    text-align: center;
+    color: goldenrod;
+    margin-top: 5%;
+    padding-bottom: 2%;
+}
+.get-in-touch-p{
+    color: white;
+    margin-top: 1%;
+    margin-left: 17%;
+    margin-right: 5%;
+}
+.get-in-touch-icon{
+    color: goldenrod;
+    font-size: 22px;
+    margin-left: 24%;
+    margin-top: 3.5%;
+}
+.get-in-touch-add{
+    color: white;
+    margin-left: 31.5%;
+    margin-top: -5%;
+}
+
+
+@media (min-width:768px){
+    .page1{
+        height: 430px;
+    }
+    .slider{
+        padding-top: 10px;
+        margin-top: 70px;
+    }
+    .circle{
+        width:22px;
+        height:22px;
+        border-radius: 50%;
+        margin-left: 5px;
+        margin: 15px;  
+    }
+    .logo{
+        margin-left: 40%;
+        margin-top: -21%;
+        font-weight: 900;
+        font-size: 45px;
+
+    }
+    .page1-p{
+        margin-left: 160px;
+        margin-top: 55px;
+        font-size: 25px;
+    }
+    .page1-h1{
+        margin-left: 160px;
+        margin-top: 13px;
+        margin-bottom: 40px;
+        font-weight: 900;
+        font-size: 40px;
+        padding: 5px;
+    }
+    .page1-a{
+        margin-left: 33%;
+       font-size: 25px;
+       font-weight: 700;
+        padding: 15px;
+
+    }
+    .page2-img{
+        width: 80%;
+        height: 70%;
+    }
+    .page2-a{
+        font-size: 23px;
+        font-weight: 600;
+        margin-left: 10%;    
+    }
+    .page2-h1{
+        margin-left: 10%;
+        font-size: 35px;   
+    }
+    .page2-p{
+        margin-top: 15px;
+        margin-left: 10%;
+        margin-bottom: 20px;
+        padding-right: 12%;
+        font-size: 25px;
+    }
+    .page2-a1{
+        margin-left: 10%;
+        padding: 10px;
+        font-size: 25px;
+        font-weight: 700;
+    }
+    .page2-div{
+        font-size: 25px;
+        margin-left: 9%;
+        margin-right: 9%;
+
+    }
+    .icon{
+        position: absolute;
+        margin-top: 1%;
+        font-size: 35px;
+    
+    }
+    .page3{
+        height: 610px;
+    }
+    .page3-a{
+        margin-left: 8%;
+    }
+    .page3-h1{
+        font-size: 25px;
+        margin-left: 8%;   
+    }
+    .page3-p{
+        padding-right: 10%;
+        font-size: 15.5px;
+        margin-left: 8%;
+    }
+    .page3-a1{
+        margin-left: 8%;
+    }
+    .div1{
+        position: absolute;
+        margin-top: 4%;
+        margin-left: 7%;
+        width: 32%;
+    }
+     .div1 .icon1{
+        margin-left: 1%;
+     }
+    .div1 h4{
+        position: absolute;
+        margin-left: 25%;
+    }
+    .div1 p{
+        position: absolute;
+        margin-left: 25%;
+        margin-top: 12%;
+
+    }
+    .div1 a{
+        position: absolute;
+        margin-top: 52%;
+        margin-left: 25%;
+    }
+
+    .div2{
+        position: absolute;
+        margin-top: -10%;
+        margin-left: 55%;
+        width: 32%;
+    }
+     .div2 .icon1{
+        margin-left: 1%;
+        margin-top: 1%;
+     }
+    .div2 h4{
+        position: absolute;
+        margin-left: 25%;
+        margin-top: 1%;
+    }
+    .div2 p{
+        position: absolute;
+        margin-left: 25%;
+        margin-top: 12%;
+
+    }
+    .div2 a{
+        position: absolute;
+        margin-top: 52%;
+        margin-left: 25%;
+    }
+
+    .div3{
+        position: absolute;
+        margin-top: 4%;
+        margin-left: 7%;
+        width: 32%;
+    }
+     .div3 .icon1{
+        margin-left: 1%;
+        margin-top: -27.5%;
+     }
+    .div3 h4{
+        position: absolute;
+        margin-left: 25%;
+        margin-top: -24%;
+    }
+    .div3 p{
+        position: absolute;
+        margin-left: 25%;
+        margin-top: -13%;
+
+    }
+    .div3 a{
+        position: absolute;
+        margin-top:  27%;
+        margin-left: 25%;
+    }
+
+    .div4{
+        position: absolute;
+        margin-top: -10%;
+        margin-left: 55%;
+        width: 32%;
+    }
+     .div4 .icon1{
+        margin-left: 1%;
+        margin-top: -32%;
+     }
+    .div4 h4{
+        position: absolute;
+        margin-left: 25%;
+        margin-top: -32%;
+    }
+    .div4 p{
+        position: absolute;
+        margin-left: 25%;
+        margin-top: -20%;
+
+    }
+    .div4 a{
+        position: absolute;
+        margin-top: 20%;
+        margin-left: 25%;
+    }
+    .page4{
+        height: 350px;
+    }
+    .page4-a{
+        margin-left: 7%;
+    }
+    .page4-h1{
+        margin-left: 7%;
+    }
+    .page4-p{
+        margin-right: 43%;
+        margin-left: 7%;
+        
+    }
+    .page4-p1{
+        margin-left: 7%;
+    }
+    .page4-a1{
+        margin-left: 7%;
+    }
+    .b25{
+        position: absolute;
+        margin-left: 47%;
+        margin-top: -25%;
+        padding: 7px 7px 9px 7px;
+    }
+    .b225{
+        position: absolute;
+        margin-left: 72%;
+        margin-top: -25%;
+        padding: 7px 25px 9px 7px;
+    }
+    .b1050{
+        position: absolute;
+        margin-left: 47%;
+        margin-top: -12%;
+        padding: 7px 32px 9px 7px;
+    }
+    .b2500{
+        position: absolute;
+        margin-left: 72%;
+        margin-top: -12%;
+        padding: 7px 0 9px 6px;
+    }
+    .page5{
+        height: 350px;
+    }
+    .page5-a{
+        margin-left: 7%;
+    }
+    .page5-h1{
+        margin-left: 7%;
+    }
+    .page5-p{
+        margin-right: 60%;
+        margin-left: 7%;   
+    }
+    .page5-a1{
+        margin-left: 7%;
+    }
+    .jb-i{
+        position: relative;
+        width: 140px;
+        height: 250px;
+        margin-top: -35%;
+        margin-left: 37%;
+        padding-bottom: 10%;
+    }
+    .jb-h3{
+        position: absolute;
+        margin-top: -8%;
+        margin-left: 39%;
+    }
+    .jb-p{
+        position: absolute;
+        margin-top: -4%;
+        margin-left: 42%;
+    }
+     
+    .pw-i{
+        position: absolute;
+        width: 140px;
+        height: 250px;
+        margin-top: -33%;
+        margin-left: 57%;
+        padding-bottom: 10%;
+    }
+    .pw-h3{
+        position: absolute;
+        margin-top: -8%;
+        margin-left: 59%;
+    }
+    .pw-p{
+        position: absolute;
+        margin-top: -4%;
+        margin-left: 62%;
+    }
+    .jd-i{
+        position: absolute;
+        width: 140px;
+        height: 250px;
+        margin-top: -33%;
+        margin-left: 77%;
+        padding-bottom: 10%;
+    }
+    .jd-h3{
+        position: absolute;
+        margin-top: -8%;
+        margin-left: 80%;
+    }
+    .jd-p{
+        position: absolute;
+        margin-top: -4%;
+        margin-left: 80%;
+    }
+    .slider-column{
+        position: absolute;
+        display: inline-block;
+        margin-left: 60.5%;
+        margin-top: 1%;
+        display: flex;  
+    }
+    .page6{
+        height: 770px;
+    }
+    .page6-a{
+        margin-left: 7%;
+    }
+    .page6-h1{
+        margin-top: 2%;
+        margin-left: 7%;
+        font-size: 22px;
+    }
+    .page6-p{
+        margin-top: 1%;
+        margin-left: 7%;
+        margin-right: 50%;
+    }
+    .page6-h4{
+        margin-left: 7%;
+        margin-bottom: 25px;
+    }
+    .page6-a1{
+        margin-left: 7%;
+    } 
+    .price-box{
+        margin: 10%;
+        width: 280px;
+        height: 200px;
+        margin-top: 5%;
+        border: 1px solid rgb(194, 190, 190);
+        padding-bottom: 50%;    
+    }
+    .b1{
+        margin-left: 9%;
+    }
+    .b2{
+        margin-left: 55%;
+        margin-top: -60.2%;
+    }
+    .price-box-p{
+        margin-left: 16%;
+    }
+    .price-box-a{
+        margin-left: 9.5%;
+    }
+    .page7{
+        height: 630px;
+    }
+    .page7-p{
+       margin-right: 35%;
+    }
+    .page7-div{
+        padding-bottom: 4.5% ;
+    }
+    .page7-img{
+        position: absolute;
+        margin-top: -3%;
+        margin-left: 23%;
+    }
+    .page7-h3{
+        position: absolute;
+        margin-top: -2%;
+    }
+    .page7-p2{
+        position: absolute;
+        margin-top: 1.5%;
+
+    }
+    .page8{
+        height: 470px;
+    }
+    .page8-a{
+        margin-left: 45%;
+    }
+    .pdi1{
+        width: 300px;
+        height: 350px;
+        margin-left: 8%;
+        padding-bottom: 15%;
+    }
+    .y1{
+        margin-left: 8%;
+        margin-top: -24.8%;
+    }
+    .pd1i1{
+        margin-left: -3%;
+        margin-top: 35%;
+    }
+    .pd1p1{
+        margin-left: 18%;
+        margin-top: -13%;
+    }
+    .picon1{
+        left: 30%;
+        margin-top: 36%;
+    }
+    .pd1p2{
+        left: -23%;
+        margin-top: -13%;
+    }
+    .pd1h1{
+        margin-top: -7%;
+        margin-left: 12%;
+        margin-right: 50%;
+    }
+    .pdi2{
+        position: absolute;
+        width: 300px;
+        height: 350px;
+        padding-bottom: 15%;
+        margin-left: 53.5%;
+        margin-top: -46%;
+    }
+    .y2{
+        margin-left: 53.5%;
+        margin-top: -24.7%;
+    }
+    
+    .pd1i2{
+        left: 57.7%;
+        margin-top: -14%;
+    }
+    
+    .pd1p3{
+        margin-top: -13%;
+        margin-left: 64%;
+    }
+    .picon2{
+        left: 76.5%;
+        margin-top: -13.2%;
+    }
+    .pd1p4{
+        left: 23.3%;
+        margin-top: -13%;
+    }
+    .pd1h2{
+        margin-top: -7%;
+        margin-left: 58%;
+        margin-right: 3%;
+    }
+   
+    .footer{
+        height: 560px;
+    }
+    .footer-h1{
+        margin-left: -70%;
+        margin-top: 10%;
+    }
+    .footer-p{
+        margin-left: 6%;
+        margin-right: 60%;
+    }
+    .page9-icon{
+        margin-left: 8%;
+    }
+    .Links{
+        margin-left: 10%;
+        margin-top: -20%;
+    }
+    .Links1{
+        margin-left: 60%;
+        margin-top: -35%;
+    }
+    .Quick-links{
+        margin-left: -3.5%;
+    }
+    .Popular-links{
+       margin-left: 5%;
+       font-weight: 600;
+    }
+
+    .get-in-touch{
+        margin-left: -73%;
+        margin-top: -8%;
+    }
+    .get-in-touch-p{
+       margin-left: 7%; 
+       margin-right: 60%;
+    }
+    .get-in-touch-icon{
+        margin-left: 7%;
+    }
+    .get-in-touch-add{
+        margin-left: 11%;
+        margin-top: -2.5%;
+    }
+
+     
+
+       
+}
+@media (min-width:1024px){
+    .page1{
+       padding-top: 8%;
+       height: 550px;
+
+       
+    }
+    .parent-box{
+        display: none;
+    }
+    .page1-ul{
+        display: block;
+        padding-top: 1.5%;
+        padding-right: 3%;
+        font-size: 15px;
+    }
+    .slider{
+        padding-top: 15px;
+        margin-top: 90px;
+    }
+    .logo{
+        margin-left: 3%;
+        margin-top: -16%; 
+        width:160px ;
+        height: 60px;
+    }
+    .page1-p{
+        margin-left: 210px;
+        margin-top: 120px;
+        font-size: 30px;
+       }
+    .page1-h1{
+    margin-left: 210px;
+    margin-top: 20px;
+    margin-bottom: 28px;
+
+    }
+    .page1-a{
+       margin-left: 18%;
+       font-size: 20px;
+       font-weight: 600;
+       padding: 8px;
+    }
+    
+    .page2-img{
+        width: 30%;
+        margin-left: 4%;
+        margin-top: 4%;
+    }
+    .page2-a{
+        position: absolute;
+        top: 100%;
+        left: 27%;
+     }
+     .page2-h1{
+         position: absolute;
+         top: 105%;
+         margin-left:37% ;
+         font-size: 190%
+     }
+     .page2-p{
+         position: absolute;
+         padding-right: 8%;
+         top: 120%;
+         left: 27%;
+     }
+     .page2-a1{
+         position: absolute;
+         top: 145%;
+         left: 27%;
+         padding: 5px;
+         margin-top: 3%;
+     }
+     .page2-div{
+        padding-left: 5%;
+        padding-right: 3%;
+        display: inline-block;
+        margin-top: 7px;
+        margin-bottom: 13px;
+        margin-left: 4%;
+        margin-right: 0;
+    }
+    .icon{
+        margin-left: -4%;
+    }
+    .page2-div-h4{
+        margin-left: -1%;
+        margin-bottom: 2%;
+    }
+    .page2-add{
+        margin-left: -1%;
+       
+
+    }
+    .page3{
+        height: 400px;
+    }
+    .page3-a{
+        margin-left: 4%;
+    }
+    .page3-h1{
+        margin-left: 4%;
+        font-size: 150%;
+    }
+    .page3-p{
+        margin-left: 4%;
+        margin-right: 60%;
+        font-size: 140%;
+    }
+    .page3-a1{
+        margin-left: 4%;
+    }
+    .div1{
+        margin-top: -19%;
+        margin-left: 37%;
+        width: 32%;
+    }
+     .div1 .icon1{
+        margin-left: 8%;
+     }
+    .div1 h4{
+        margin-left: 21.5%;
+    }
+    .div1 p{
+        margin-left: 21.5%;
+        margin-top: 8%;
+        margin-right: 25%;
+
+    }
+    .div1 a{
+        margin-top: 27%;
+        margin-left: 21.5%;
+    }
+
+    .div2{
+        
+        margin-top: -28%;
+        margin-left: 65%;
+        width: 32%;
+    }
+     .div2 .icon1{
+        margin-left: 8%;
+     }
+    .div2 h4{
+        margin-left: 21.5%;
+    }
+    .div2 p{
+        margin-left: 21.5%;
+        margin-top: 8%;
+        margin-right: 25%;
+
+    }
+    .div2 a{
+        margin-top: 28%;
+        margin-left: 21.5%;
+    }
+
+    .div3{
+        margin-top: -18%;
+        margin-left: 37%;
+        width: 32%;
+    }
+     .div3 .icon1{
+        margin-left: 10%;
+        margin-top: -24.5%;
+     }
+    .div3 h4{
+        margin-left: 21.5%;
+    }
+    .div3 p{
+        margin-left: 21.5%;
+        margin-top: -18%;
+        margin-right: 25%;
+
+    }
+    .div3 a{
+        margin-top: 1.5%;
+        margin-left: 21.5%;
+    }
+
+    .div4{
+        margin-top: -26.5%;
+        margin-left: 65%;
+        width: 32%;
+    }
+     .div4 .icon1{
+        margin-left: 10%;
+     }
+    .div4 h4{
+        margin-left: 21.5%;
+    }
+    .div4 p{
+        margin-left: 21.5%;
+        margin-top: -25%;
+        margin-right: 25%;
+
+    }
+    .div4 a{
+        margin-top: -6%;
+        margin-left: 21.5%;
+    }
+    .page4{
+        height: 400px;
+    }
+    .page4-a{
+        margin-top: -5%;
+        margin-left: 4.2%;
+    }
+    .page4-h1{
+         margin-left: 4.2%;
+        font-size: 25px;
+    }
+    .page4-p{
+         margin-right: 67%;
+         margin-left: 4.2%;
+         font-size: 25px;  
+    }
+    .page4-p1{
+        margin-left: 4.2%;
+    }
+    .page4-a1{
+        margin-bottom: 5%;
+        margin-left: 4.2%;
+    }
+    .b25{
+        position: absolute;
+        margin-left: 47%;
+        margin-top: -18%;
+        font-size: 15px;
+        padding: 20px;
+    }
+    .b225{
+        position: absolute;
+        margin-left: 72%;
+        margin-top: -18%;
+        padding: 20px 20px 20px 20px;
+    }
+    .b1050{
+        position: absolute;
+        margin-left: 47%;
+        margin-top: -8%;
+        font-size: 15px;
+        padding: 20px 40px 20px 20px;
+        
+    }
+    .b2500{
+        position: absolute;
+        margin-left: 72%;
+        margin-top: -8%;
+        font-size: 15px;
+        padding: 20px 10px 20px 20px;
+        }
+
+   .page5{
+            height: 330px;
+        }
+    .page5-a{
+            margin-left: 4%;
+        }
+     .page5-h1{
+            margin-left: 4%;
+            font-size: 30px;
+        }
+     .page5-p{
+            margin-right: 63%;
+            margin-left: 4%;   
+        }
+    .page5-a1{
+            margin-left: 4%;
+        }
+     .jb-i{
+            position: relative;
+            width: 160px;
+            height: 255px;
+            margin-top: -35%;
+            margin-left: 40%;
+            padding-bottom: 6.5%;
+        }
+      .jb-h3{
+            position: absolute;
+            margin-top: -5.5%;
+            margin-left: 41.5%;
+        }
+     .jb-p{
+            position: absolute;
+            margin-top: -3%;
+            margin-left: 43%;
+        }
+         
+    .pw-i{
+            position: absolute;
+            width: 160px;
+            height: 255px;
+            margin-top: -21%;
+            margin-left: 56.5%;
+            padding-bottom: 6.5%;
+        }
+    .pw-h3{
+            position: absolute;
+            margin-top: -5.5%;
+            margin-left: 58.5%;
+        }
+     .pw-p{
+            position: absolute;
+            margin-top: -3%;
+            margin-left: 60%;
+        }
+     .jd-i{
+            position: absolute;
+            width: 160px;
+            height: 255px;
+            margin-top: -21%;
+            margin-left: 73%;
+            padding-bottom: 6.5%;
+        }
+     .jd-h3{
+            position: absolute;
+            margin-top: -5.5%;
+            margin-left: 75.5%;
+        }
+    .jd-p{
+            position: absolute;
+            margin-top: -3%;
+            margin-left: 75%;
+        }
+     .slider-column{
+            position: absolute;
+            display: inline-block;
+            margin-left: 59%;
+            margin-top: 1%;
+            display: flex;  
+        }
+        .page6{
+            height: 480px;
+        }
+        .page6-a{
+            margin-left: 60%;
+    
+        }
+        .page6-h1{
+            margin-left: 60%;
+            margin-top: 1%;
+            font-size: 25px;
+        }
+        .page6-p{
+            display: inline-block;
+            margin-left: 60%; 
+            margin-right: 10%;
+            margin-bottom: 1%; 
+            /* font-size: 20px;  */
+        }
+        .page6-h4{
+            margin-left: 60%;
+        }
+        .page6-a1{
+            margin-left: 60%;
+        }
+
+        .price-box{
+            margin: 10%;
+            width: 280px;
+            height: 200px;
+            margin-left: 5%;
+            margin-top: -20%;
+            border: 1px solid rgb(194, 190, 190);
+            padding-bottom: 30%;    
+        }
+        .b2{
+            margin-top: -40%;
+            margin-left: 35%;
+        }
+        .price-box-p{
+            margin-left: 5%;
+        }
+        .price-box-a{
+            margin-left: 6%;
+            margin-top: 2%;
+        }
+        .page7{
+            height: 330px;
+        }
+         .page7-a{
+            margin-left: 60px;
+         }
+         .page7-h1{
+            margin-left: 60px;
+         }
+        .page7-p{
+            margin-right: 70%;
+            margin-left: 60px;
+        }
+        .page7-a1{
+            margin-left: 60px;
+        }
+        .d1{
+            margin-right: 40%;
+            margin-top: -17%;
+            margin-left: 30%;
+        }
+        .d2{
+            margin-right: 10%;
+            margin-top: -17%;
+            margin-left: 60%;
+        }
+        .i1{
+            margin-top: -3%;
+            margin-left: 35%;
+        }
+        .ph1{
+            margin-top: -2.5%;
+            margin-left: 40.5%;
+        }
+        .pp1{
+            margin-top: -0.7%;
+            margin-left: 40.5%;
+        }
+        .i2{
+            margin-top: -3%;
+            margin-left: 65%;
+        }
+        .ph2{
+            margin-top: -2.5%;
+            margin-left: 70.5%;
+        }
+        .pp2{
+            margin-top: -0.7%;
+            margin-left: 70.5%;
+        }
+        .slider-column1{
+            position: absolute;
+            display: inline-block;
+            margin-left: 56%;
+            margin-top: 3%;
+            display: flex;  
+        }
+        .page8{
+            height: 500px;
+        }
+        .page8-a{
+            margin-left: 46.5%;
+        }
+
+        .pdi1{
+            width: 470px;
+            height: 370px;
+            margin-left: 8%;
+            padding-bottom: 12%;
+        }
+        .y1{
+            width: 76px;
+            height: 73px;
+            margin-left: 8%;
+            margin-top: -18.3%;
+        }
+        .pd1i1{
+            margin-left: -5%;
+            margin-top: 23%;
+        }
+        .pd1p1{
+            margin-left: 14%;
+            margin-top: -9.8%;
+        }
+        .picon1{
+            left: 22%;
+            margin-top: 23.8%;
+        }
+        .pd1p2{
+            left: -32.2%;
+            margin-top: -9.7%;
+        }
+        .pd1h1{
+            margin-top: -5%;
+            margin-left: 10.3%;
+            margin-right: 60%;
+        }
+        .pdi2{
+            position: absolute;
+            width: 470px;
+            height: 370px;
+            padding-bottom: 12%;
+            margin-left: 53.5%;
+            margin-top: -30.5%;
+        }
+        .y2{
+            width: 76px;
+            height: 73px;
+            margin-left: 53.5%;
+            margin-top: -18.3%;
+        }
+        
+        .pd1i2{
+            left: 57.7%;
+             margin-top: -10.5%;
+        }
+        
+        .pd1p3{
+            margin-top: -10%;
+            margin-left: 62%;
+        }
+        .picon2{
+            left: 69.5%;
+            margin-top: -10%;
+        }
+        .pd1p4{
+            left: 15.5%;
+            margin-top: -10%;
+        }
+        .pd1h2{
+            margin-top: -5%;
+            margin-left: 58%;
+            margin-right: 10%;
+        }
+
+        .footer{
+            height: 310px;
+        }
+
+        .footer-h1{
+            position: absolute;
+            margin-left: 2%;
+            margin-top: 5%;
+        }
+        .footer-p{
+            margin-left: 2%;
+            margin-top: 10%;
+            margin-right: 70%;
+        }
+        .page9-icon{
+           margin-left: 7%;
+           margin-right: 12%;
+        }
+        .Links{
+            margin-left: -10%;
+            margin-top: -22%;
+        }
+        .Links1{
+            margin-left: 15%;
+            margin-top: -26%;
+        }
+        .Quick-links{
+            margin-left: -10%;
+        }
+        .Popular-links{
+            margin-left: -7%;
+
+        }
+        .get-in-touch{
+            margin-left: 55%;
+            margin-top: -22%;
+        }
+        .get-in-touch-p{
+         margin-left: 73%;
+         margin-right: 2%; 
+        }
+        .get-in-touch-icon{
+            font-size: 80%;
+            margin-left: 73%;
+            /* margin-top: 2%; */
+        }
+        .get-in-touch-add{
+            font-size: 80%;
+            margin-left: 75%;
+            margin-top: -1.5%;
+        }
+}   
